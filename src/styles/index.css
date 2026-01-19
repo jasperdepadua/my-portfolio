@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap");
+
+@import "tailwindcss";
+
+/* ================================
+   Responsive Font Scaling
+   ================================ */
+@import "./responsive.css";
+
+/* ================================
+   Tailwind Theme Configuration
+   ================================ */
+@theme {
+  /* Custom Colors */
+  --color-custom-black: #0b0b0b;
+  --color-primary: #ffffff;
+  --color-secondary: #9ca3af;
+  --color-accent: #3b82f6;
+
+  /* Custom Fonts */
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-heading: "Space Grotesk", system-ui, sans-serif;
+}
+
+/* ================================
+   Base Styles
+   ================================ */
+@layer base {
+  body {
+    @apply bg-custom-black text-primary font-body;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading;
+  }
+
+  a {
+    @apply text-accent no-underline transition-all duration-200;
+  }
+
+  a:hover {
+    @apply underline;
+    cursor: pointer;
+  }
+}

@@ -1,0 +1,44 @@
+/* ================================
+   MOBILE → DESKTOP FLUID SCALING
+   ================================ */
+html {
+  /*
+    Scales smoothly between:
+    - 14px on small devices
+    - 16px at 1440px
+    - 18px near 1920px
+  */
+  font-size: clamp(14px, 1vw + 0.75rem, 18px);
+}
+
+/* ================================
+   ULTRA-WIDE OVERRIDES
+   ================================ */
+
+/* Full HD+ (1920px) */
+@media (min-width: 1920px) {
+  html {
+    font-size: 18px;
+  }
+}
+
+/* 2K (2560px) */
+@media (min-width: 2560px) {
+  html {
+    font-size: 20px;
+  }
+}
+
+/* 4K (3840px) */
+@media (min-width: 3840px) {
+  html {
+    font-size: 22px;
+  }
+}
+
+/* 8K (7680px) */
+@media (min-width: 7680px) {
+  html {
+    font-size: 26px;
+  }
+}

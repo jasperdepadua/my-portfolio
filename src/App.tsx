@@ -1,35 +1,23 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { Button } from "./components/ui/Button";
 
-function App() {
-  const [count, setCount] = useState(0)
-
+const App = () => {
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
+    <main className="min-h-screen p-8">
+      <h1 className="text-4xl mb-4">Vite + Tailwind v4 + SCSS</h1>
+      <p className="text-secondary max-w-xl">
+        This setup uses global CSS design tokens, fluid typography, and
+        SCSS-powered responsiveness without touching Tailwind config.
       </p>
-    </>
-  )
-}
 
-export default App
+      <a href="#" className="inline-block mt-4">
+        Accent link
+      </a>
+      <div className="border border-primary rounded-full p-4">container</div>
+      <Button variant={"outlined"} size={"default"}>
+        Click me
+      </Button>
+    </main>
+  );
+};
+
+export default App;
